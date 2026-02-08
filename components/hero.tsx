@@ -18,18 +18,19 @@ export function Hero() {
       <div className="relative mx-auto max-w-7xl px-6 py-28">
         <div className="grid items-center gap-20 lg:grid-cols-2">
 
-          {/* 🖼️ IMAGE — LEFT */}
-          <div className="relative mx-auto lg:mx-0">
-            <div className="relative aspect-[3/4] max-w-md overflow-hidden rounded-[140px] shadow-[0_55px_120px_-40px_rgba(0,0,0,0.45)]">
-              <Image
-                src="/images/Dr. Maya Reynolds.png"
-                alt="Dr. Maya Reynolds"
-                fill
-                priority
-                className="object-cover"
-              />
-            </div>
-          </div>
+         {/* 🖼️ IMAGE — LEFT */}
+<div className="relative mx-auto lg:mx-0 w-full max-w-md">
+  <div className="relative w-full h-[400px] sm:h-[500px] md:h-[600px] overflow-hidden rounded-[40px] shadow-[0_20px_55px_-16px_rgba(0,0,0,0.45)]">
+    <Image
+      src="/images/dr-maya-hero.jpg"
+      alt="Dr. Maya Reynolds"
+      fill
+      priority
+      className="object-cover"
+    />
+  </div>
+</div>
+
 
           {/* 📝 TEXT — RIGHT */}
           <div className="max-w-xl">
