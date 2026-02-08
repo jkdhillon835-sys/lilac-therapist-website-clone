@@ -22,7 +22,7 @@ export function Hero() {
 <div className="relative mx-auto lg:mx-0 w-full max-w-md">
   <div className="relative w-full h-[400px] sm:h-[500px] md:h-[600px] overflow-hidden rounded-[40px] shadow-[0_20px_55px_-16px_rgba(0,0,0,0.45)]">
     <Image
-      src="/images/dr-maya-hero.jpg"
+      src="/images/Dr. Maya Reynolds.png"
       alt="Dr. Maya Reynolds"
       fill
       priority
